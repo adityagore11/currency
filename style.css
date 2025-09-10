@@ -1,0 +1,144 @@
+/* Global Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1e3a8a;
+  padding: 15px 50px;
+  color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+.logo img {
+  height: 40px;
+  margin-right: 10px;
+}
+.navbar nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.navbar nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.btn {
+  background: #fbbf24;
+  color: black;
+  padding: 10px 20px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Converter Section */
+.converter-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fff;
+}
+.converter-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+.converter-box select, 
+.converter-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.swap {
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Chart */
+.chart-section {
+  background: #eef2ff;
+  text-align: center;
+  padding: 40px 20px;
+}
+.chart-placeholder {
+  height: 250px;
+  background: #ddd;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Rates Tables */
+.rates-section {
+  padding: 40px 20px;
+  background: #fff;
+  text-align: center;
+}
+.tables {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+.table-box {
+  background: #f3f4f6;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+/* About */
+.about-section {
+  background: #eef2ff;
+  text-align: center;
+  padding: 40px 20px;
+}
+.about-section ul {
+  list-style: none;
+  padding: 0;
+}
+.about-section li {
+  margin: 10px 0;
+}
+
+/* Footer */
+.footer {
+  background: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+.footer-links a {
+  color: #fbbf24;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+  .converter-box {
+    flex-direction: column;
+  }
+  .tables {
+    flex-direction: column;
+    align-items: center;
+  }
+}
